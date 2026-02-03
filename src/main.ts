@@ -1,1 +1,6 @@
-console.log('Hello')
+function Log(target: any) {
+  console.log(target)
+}
+
+@Log
+class Example {}
